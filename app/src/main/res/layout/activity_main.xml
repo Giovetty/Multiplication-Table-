@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#4F84AF"
+    android:background="#6999BF"
     tools:context=".MainActivity">
 
     <TextView
@@ -14,6 +14,7 @@
         android:layout_height="wrap_content"
         android:text="Multiplication Tables"
         android:textSize="34sp"
+        android:textStyle="bold"
         tools:layout_editor_absoluteX="48dp"
         tools:layout_editor_absoluteY="104dp" />
 
