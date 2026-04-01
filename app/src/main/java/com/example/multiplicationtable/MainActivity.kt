@@ -28,6 +28,9 @@ class MainActivity : AppCompatActivity() {
         multiplyButton.setOnClickListener {
             //created an explicit intent to switches between pages
             val intent= Intent(this, TableDisplay::class.java)
+            // transferring data for the number input from main page to the table display page
+            intent.putExtra("numberInput",
+                numberInput.text.toString())
             startActivity(intent)
         }
 
