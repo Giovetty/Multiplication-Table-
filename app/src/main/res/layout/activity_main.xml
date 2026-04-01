@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#A4D3D9"
+    android:background="#4F84AF"
     tools:context=".MainActivity">
 
     <TextView
@@ -25,7 +25,7 @@
         android:hint="Enter a number"
         android:inputType="number"
         android:textColor="#141414"
-        android:textColorHint="#141414"
+        android:textColorHint="#274D68"
         android:textStyle="bold"
         tools:layout_editor_absoluteX="89dp"
         tools:layout_editor_absoluteY="316dp" />
@@ -34,7 +34,7 @@
         android:id="@+id/multiplyButton"
         android:layout_width="130dp"
         android:layout_height="79dp"
-        android:backgroundTint="#BD2626"
+        android:backgroundTint="#255175"
         android:text="Button"
         tools:layout_editor_absoluteX="130dp"
         tools:layout_editor_absoluteY="500dp" />
