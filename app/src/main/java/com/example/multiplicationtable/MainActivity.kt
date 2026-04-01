@@ -22,7 +22,7 @@ class MainActivity : AppCompatActivity() {
         val multiplyButton= findViewById<Button>(R.id.multiplyButton)
         val multipliText= findViewById<TextView>(R.id.multipliText)
         val numberInput= findViewById<EditText>(R.id.numberInput)
-        val tableDisplayText= findViewById<TextView>(R.id.tableDisplayText)
+
 
         // added code when button is clicked
         multiplyButton.setOnClickListener {
