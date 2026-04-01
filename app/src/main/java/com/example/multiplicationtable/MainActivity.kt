@@ -17,15 +17,16 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-        
+
+        //added variables to UI elements
         val multiplyButton= findViewById<Button>(R.id.multiplyButton)
         val multipliText= findViewById<TextView>(R.id.multipliText)
         val numberInput= findViewById<EditText>(R.id.numberInput)
         val tableDisplayText= findViewById<TextView>(R.id.tableDisplayText)
 
-        // add code when button is clicked
+        // added code when button is clicked
         multiplyButton.setOnClickListener {
-            //create an explicit intent
+            //created an explicit intent to switches between pages
             val intent= Intent(this, TableDisplay::class.java)
             startActivity(intent)
         }
