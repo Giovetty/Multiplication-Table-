@@ -15,7 +15,7 @@ class TableDisplay : AppCompatActivity() {
         //assigning data from main page to variables
         val bundle: Bundle? = intent.extras
         //getting the number entered by the user as a string
-        val tableString: String? =bundle?.getString("number imput")
+        val tableString: String? =bundle?.getString("numberInput")
         //converting the string back into a number ready for multiplication
         val numberInput= tableString!!.toInt()
         //display the heading so we can see the value in action
@@ -23,14 +23,17 @@ class TableDisplay : AppCompatActivity() {
         //add two new lines
         var timesDisplay: String ="$numberInput x table\n\n"
 
-        //creted counter for while loop
-        var count=1
+        //created counter for while loop
+        var counter=1
 
         // displaying the number the user entered on the second page
         tableDisplayText.text= timesDisplay
-
-       while (count<=10){
-           //example: user enters 5 and count is 1, then 5 x 1 = 5(answer)
+        //added loop to generate multiplication table from 1-20
+       while (counter<=20){
+           val answer = numberInput*counter
+           timesDisplay += "$numberInput x $counter =${answer}\n"
+           //example: user enter 5 and counter is 5, then 5x5 = 25(answer)
+           counter++
        }
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
