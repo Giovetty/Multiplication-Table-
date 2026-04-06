@@ -17,8 +17,21 @@ class TableDisplay : AppCompatActivity() {
         //getting the number entered by the user as a string
         val tableString: String? =bundle?.getString("number imput")
         //converting the string back into a number ready for multiplication
-        val tableNumber= tableString?.toInt()
+        val numberInput= tableString!!.toInt()
+        //display the heading so we can see the value in action
         val tableDisplayText= findViewById<TextView>(R.id.tableDisplayText)
+        //add two new lines
+        var timesDisplay: String ="$numberInput x table\n\n"
+
+        //creted counter for while loop
+        var count=1
+
+        // displaying the number the user entered on the second page
+        tableDisplayText.text= timesDisplay
+
+       while (count<=10){
+           //example: user enters 5 and count is 1, then 5 x 1 = 5(answer)
+       }
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
