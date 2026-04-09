@@ -30,7 +30,12 @@ class TableDisplay : AppCompatActivity() {
         tableDisplayText.text= timesDisplay
         //added loop to generate multiplication table from 1-20
        while (counter<=20){
-           val answer = numberInput*counter
+           val answer = numberInput * counter
+           /* display as:
+           5 x tables
+
+           5 x 1 = 5
+            */
            timesDisplay += "$numberInput x $counter =${answer}\n"
            //example: user enter 5 and counter is 5, then 5x5 = 25(answer)
            counter++
