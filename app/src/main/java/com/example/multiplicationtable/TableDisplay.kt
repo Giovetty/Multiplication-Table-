@@ -26,8 +26,6 @@ class TableDisplay : AppCompatActivity() {
         //created counter for while loop
         var counter=1
 
-        // displaying the number the user entered on the second page
-        tableDisplayText.text= timesDisplay
         //added loop to generate multiplication table from 1-20
        while (counter<=20){
            val answer = numberInput * counter
@@ -40,6 +38,8 @@ class TableDisplay : AppCompatActivity() {
            //example: user enter 5 and counter is 5, then 5x5 = 25(answer)
            counter++
        }
+        //// displaying the number the user entered on the second page
+            tableDisplayText.text= timesDisplay
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())

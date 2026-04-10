@@ -12,11 +12,16 @@
         android:id="@+id/multipliText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Multiplication Tables"
+        android:layout_marginBottom="368dp"
+        android:text="Multiplication Table"
         android:textSize="34sp"
         android:textStyle="bold"
-        tools:layout_editor_absoluteX="48dp"
-        tools:layout_editor_absoluteY="104dp" />
+        app:layout_constraintBottom_toTopOf="@+id/multiplyButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.863" />
 
     <EditText
         android:id="@+id/numberInput"
@@ -40,8 +45,8 @@
 
     <Button
         android:id="@+id/multiplyButton"
-        android:layout_width="130dp"
-        android:layout_height="79dp"
+        android:layout_width="118dp"
+        android:layout_height="55dp"
         android:layout_marginStart="130dp"
         android:layout_marginTop="500dp"
         android:layout_marginEnd="151dp"
@@ -51,9 +56,9 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintHorizontal_bias="0.583"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="1.0" />
+        app:layout_constraintVertical_bias="0.815" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
